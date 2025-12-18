@@ -1,0 +1,4 @@
+ID   Name   Age   GPA
+1    Nguyen Van A 20   3.8
+2    Tran Thi B 19   3.9
+3    Le Van C 21   3.7
